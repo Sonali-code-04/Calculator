@@ -1,0 +1,115 @@
+:root {
+    --blue: #01637c;
+    --hovercolor: #004353;
+    --active: #00303f;
+} 
+
+
+*{
+    box-sizing: border-box;
+    font: 24px "rubik";
+    color: white;
+}
+
+.screen {
+    grid-column: 1 / 5;
+    justify-self: center;
+    margin-top: -0.2cm;
+    background-color: #766e40;
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 340px;
+    height: 100px;
+}
+
+input {
+    border: none;
+    width: 318px;
+    text-align: left;
+    margin-top: 0.4cm;
+    padding-top: 6px;
+    padding-left: 8px;
+    font-size: 40px;
+    letter-spacing: 3px;
+    background: none;
+}
+
+.grid-container  {
+    display: grid;
+    width: 380px;
+    height: 600px;
+    background: var(--blue);
+    border: 2px solid black;
+    border-radius: 40px 40px 65px 65px;
+    outline: 6px solid var(--blue);
+    box-shadow: 0 25px 50px -12px rgb(0, 0, 0);
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: 80px 80px 80px 80px;
+    padding: 10px;
+    justify-content: space-evenly;
+    gap: 4px;
+    align-content: center;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+button {
+    cursor: pointer;
+    font-size: 24px;
+    background-color: #00566b;
+    border: 1px solid var(--hovercolor);
+    text-align: center;
+    line-height: 2.8;
+    margin-left: 0.12cm;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    transform: 0.4s;
+}
+
+button:hover {
+    background: var(--hovercolor);
+}
+
+[class*-"grid-item"]:active {
+    background: var(--active);
+}
+
+[class*-"grid-item"] {
+    margin-top: 0.5cm;
+}
+
+#btn {
+    width: 70px;
+    height: 30px;
+    border-radius: 10px;
+    margin-top: 1.1cm;
+    line-height: 1.6;
+}  
+
+#zero {
+    grid-column: 1/3;
+    width: 150px;
+    border-radius: 50px;
+}
+
+#equal {
+    grid-area: 5 / 4 / 7 /5;
+    height: 165px;
+    width: 70px;
+    border-radius: 50px;
+    line-height: 7;
+}
+
+.grid-item4 {
+    grid-area: 4 / 4 / 5 / 5;
+}
+
+.grid-item17 {
+    grid-area: 3 / 4 / 4 / 5;
+}
+.grid-item15 {
+    grid-column: 3 / 4;
+}
