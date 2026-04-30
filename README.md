@@ -34,3 +34,13 @@ This project helped me understand:
 ## Screenshot
 
 <img width="866" height="876" alt="Screenshot " src="https://github.com/user-attachments/assets/6f29b253-46d2-4a25-9679-d87c2a278e58" />
+
+## Future Improvements
+
+* Add keyboard input support
+* Addscientific calculator functions
+* Improve UI/UX design
+
+ ## Author
+
+ Sonali
